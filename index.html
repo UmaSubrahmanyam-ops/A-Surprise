@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Surprise Made With Love ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+
+<body>
+
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar" id="navbar">
+
+        <div class="logo">♡ Our Little World</div>
+
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <div class="nav-links" id="navLinks">
+            <button data-screen="giftsScreen">Home</button>
+            <button data-screen="flowersScreen">Flowers</button>
+            <button data-screen="musicScreen">Music</button>
+            <button data-screen="letterScreen">Love Letter</button>
+        </div>
+
+    </nav>
+
+    <main>
+
+        <!-- QR CODE SCREEN -->
+        <section class="screen active" id="qrScreen">
+
+            <div class="qr-card">
+
+                <p class="eyebrow">A special surprise awaits</p>
+
+                <h1>Scan To Unlock<br>My Little Surprise</h1>
+
+                <div class="qr-decoration">
+                    <div id="qrcode"></div>
+                    <span class="qr-heart">♥</span>
+                </div>
+
+                <p class="soft-text">
+                    Scan this code to enter our little world.
+                </p>
+
+                <button class="primary-btn" onclick="showScreen('lockScreen')">
+                    Open Surprise ❤️
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- PASSWORD SCREEN -->
+        <section class="screen" id="lockScreen">
+
+            <div class="lock-card">
+
+                <p class="eyebrow">A little surprise made with love</p>
+
+                <h1>Enter Our Secret Code</h1>
+
+                <p class="soft-text">
+                    Only you know the way to my heart.
+                </p>
+
+                <div class="couple-photos">
+
+                    <img src="assets/her-photo.jpg"
+                         onerror="this.src='https://placehold.co/150x150/f8dce8/b64d79?text=Sravanthi'"
+                         alt="Sravanthi">
+
+                    <span>♥</span>
+
+                    <img src="assets/your-photo.jpg"
+                         onerror="this.src='https://placehold.co/150x150/f8dce8/b64d79?text=Subbu'"
+                         alt="Your photo">
+
+                </div>
+
+                <div class="password-dots" id="passwordDots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div class="keypad">
+
+                    <button data-number="1">1</button>
+                    <button data-number="2">2</button>
+                    <button data-number="3">3</button>
+
+                    <button data-number="4">4</button>
+                    <button data-number="5">5</button>
+                    <button data-number="6">6</button>
+
+                    <button data-number="7">7</button>
+                    <button data-number="8">8</button>
+                    <button data-number="9">9</button>
+
+                    <button id="deleteNumber">⌫</button>
+                    <button data-number="0">0</button>
+                    <button id="submitPassword">♥</button>
+
+                </div>
+
+                <p id="passwordMessage"></p>
+
+                <p class="tiny-text">
+                    Made with endless love ✨
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- GIFTS HOME -->
+        <section class="screen" id="giftsScreen">
+
+            <div class="page-container">
+
+                <p class="eyebrow">Welcome to your surprise</p>
+
+                <h1>You Unlocked It 💗</h1>
+
+                <p class="soft-text">
+                    Three little surprises are waiting for you.
+                </p>
+
+                <div class="gift-container">
+
+                    <button class="gift-box" data-screen="flowersScreen">
+                        <span class="gift-emoji">🎁</span>
+                        <h3>Gift One</h3>
+                        <p>Something beautiful</p>
+                    </button>
+
+                    <button class="gift-box" data-screen="musicScreen">
+                        <span class="gift-emoji">🎁</span>
+                        <h3>Gift Two</h3>
+                        <p>A special melody</p>
+                    </button>
+
+                    <button class="gift-box" data-screen="letterScreen">
+                        <span class="gift-emoji">🎁</span>
+                        <h3>Gift Three</h3>
+                        <p>Words from my girl</p>
+                    </button>
+
+                </div>
+
+                <p class="tiny-text">
+                    Open each gift to discover your surprises.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- FLOWERS PAGE -->
+        <section class="screen" id="flowersScreen">
+
+            <div class="page-container flowers-page">
+
+                <p class="eyebrow">Gift One · Just for you</p>
+
+                <h1>Your Favourite Tulips</h1>
+
+                <p class="soft-text">
+                    A beautiful flower for a beautiful person.
+                </p>
+
+                <div class="flower-layout">
+
+                    <div class="flower-message left-message">
+                        You make my world brighter.
+                    </div>
+
+                    <div class="flower-bouquet">
+                        <img src="assets/tulips.png"
+                             alt="Beautiful tulip bouquet"
+                             onerror="this.style.display='none';document.getElementById('flowerFallback').style.display='block'">
+
+                        <div id="flowerFallback">💐</div>
+                    </div>
+
+                    <div class="flower-message right-message">
+                        You deserve all the happiness.
+                    </div>
+
+                    <div class="flower-message bottom-left">
+                        Every day is special with you.
+                    </div>
+
+                    <div class="flower-message bottom-right">
+                        Sending you a garden of love.
+                    </div>
+
+                </div>
+
+                <div class="flower-caption">
+                    <h2>For My Mad Girl 🌷</h2>
+                    <p>
+                        If I could give you every flower in the world,
+                        I would. Because you deserve all the beauty
+                        and happiness this world has to offer.
+                    </p>
+                </div>
+
+                <button class="primary-btn" data-screen="musicScreen">
+                    Next Surprise →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- MUSIC PAGE -->
+        <section class="screen" id="musicScreen">
+
+            <div class="page-container music-page">
+
+                <p class="eyebrow">Gift Two · Our melody</p>
+
+                <h1>A Playlist Made For You</h1>
+
+                <p class="soft-text">
+                    Every song has a little piece of my heart.
+                </p>
+
+                <div class="music-design">
+
+                    <div class="music-poster">
+                        <div class="poster-text">
+                            <span>LOVE</span>
+                            <small>SONGS FOR YOU</small>
+                        </div>
+                        <div class="poster-heart">♥</div>
+                    </div>
+
+                    <div class="vinyl">
+                        <div class="vinyl-center">♥</div>
+                    </div>
+
+                    <div class="music-notes">♫ ♪ ♬</div>
+
+                </div>
+
+                <div class="music-player">
+
+                    <h3 id="songTitle">Our Special Song ❤️</h3>
+
+                    <audio id="audioPlayer" controls>
+                        Your browser does not support audio.
+                    </audio>
+
+                    <div class="song-list" id="songList"></div>
+
+                </div>
+
+                <p class="tiny-text">
+                    A little soundtrack for our beautiful memories.
+                </p>
+
+                <button class="primary-btn" data-screen="letterScreen">
+                    Next Surprise →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- LOVE LETTER PAGE -->
+        <section class="screen" id="letterScreen">
+
+            <div class="page-container letter-page">
+
+                <p class="eyebrow">Gift Three · From my heart</p>
+
+                <h1>A Letter From My Heart</h1>
+
+                <div class="letter-decoration">
+
+                    <div class="letter-paper">
+
+                        <h2>My Dear Love ❤️</h2>
+
+                        <p>
+                            I created this little surprise especially
+                            for you. I wanted to make something special
+                            that could bring a beautiful smile to your face.
+                        </p>
+
+                        <p>
+                            You make ordinary moments feel extraordinary.
+                            Your smile, your kindness and your beautiful
+                            personality make every day more meaningful.
+                        </p>
+
+                        <p>
+                            Thank you for being a wonderful part of my life.
+                            I hope we create countless beautiful life
+                            together.
+                        </p>
+
+                        <p>
+                            No matter how busy life gets, always remember
+                            that you are someone truly special.
+                        </p>
+
+                        <div class="letter-signature">
+                            With lots of love,<br>
+                            <strong>Your Favourite Subbu ♥</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="letter-character">🐱</div>
+
+                </div>
+
+                <button class="primary-btn" data-screen="giftsScreen">
+                    Explore Gifts Again ↺
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Made with love, just for you ♡
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
